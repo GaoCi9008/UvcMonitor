@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- UVC 视频类设备 -->
+    <usb-device class="14" />
+    <!-- 部分采集卡声明为 Misc 类 -->
+    <usb-device class="239" subclass="2" />
+</resources>

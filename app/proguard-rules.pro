@@ -1,0 +1,3 @@
+-keep class com.serenegiant.** { *; }
+-keep class com.jiangdg.** { *; }
+-dontwarn com.jiangdg.**

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">UVC 监视器</string>
+    <string name="status_disconnected">未连接采集卡</string>
+    <string name="status_connected">已连接</string>
+    <string name="status_requesting">正在请求 USB 权限…</string>
+    <string name="btn_capture">截图</string>
+    <string name="btn_settings">设置</string>
+    <string name="btn_close">收起</string>
+    <string name="btn_rotate">旋转</string>
+    <string name="btn_reset">恢复默认</string>
+    <string name="label_resolution">分辨率</string>
+    <string name="label_frame_rate">帧率</string>
+    <string name="frame_rate_auto">自动（跟随信号源）</string>
+    <string name="frame_rate_fixed">%d FPS</string>
+    <string name="frame_rate_unsupported">该采集卡不支持 %1$d FPS，当前按信号源输出 %2$d fps</string>
+    <string name="label_ratio">画面比例</string>
+    <string name="label_brightness">亮度</string>
+    <string name="label_contrast">对比度</string>
+    <string name="label_saturation">饱和度</string>
+    <string name="label_hue">色相</string>
+    <string name="label_theme">主题</string>
+    <string name="ratio_origin">原始比例</string>
+    <string name="ratio_cover">全屏裁剪</string>
+    <string name="ratio_stretch">拉伸填满</string>
+    <string name="theme_system">跟随系统</string>
+    <string name="theme_light">浅色</string>
+    <string name="theme_dark">深色</string>
+    <string name="capture_saved">截图已保存到相册</string>
+    <string name="capture_failed">截图失败</string>
+    <string name="capture_not_preview">尚未开始预览，无法截图</string>
+    <string name="camera_error">摄像头错误</string>
+    <string name="switching_resolution">正在切换分辨率…</string>
+    <string name="switching_frame_rate">正在切换帧率…</string>
+    <string name="syncing_preview">正在同步画面…</string>
+    <string name="recovering_preview">画面丢失，正在自动恢复…</string>
+    <string name="no_signal_hint">无视频信号，请检查 HDMI 信号源是否开机</string>
+    <string name="camera_permission_granted">相机权限已授予，请允许 USB 设备访问</string>
+    <string name="camera_permission_denied">未授予相机权限，无法访问 UVC 采集卡（请到系统设置中开启）</string>
+</resources>

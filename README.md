@@ -68,7 +68,13 @@ sdk.dir=/path/to/Android/Sdk
 - 部分采集卡（如 MS2130）会忽略 UVC 帧间隔请求，帧率始终跟随 HDMI 信号源，App 会检测并提示“不支持”
 - 无 HDMI 信号时采集卡可能持续输出约 1 FPS 的黑帧；App 在多次自动恢复失败后会提示“无视频信号，请检查 HDMI 信号源是否开机”，信号恢复后自动出画面
 
-## 第三方组件与许可
+## 许可证
+
+本项目以 **GNU General Public License v3.0（GPL-3.0）** 发布，完整文本见 [LICENSE](LICENSE)。
+
+> `libausbc` / `libuvc` / `libuvccommon` 中的部分代码来自 Apache-2.0 协议的 AndroidUSBCamera，并包含 BSD-3 等第三方组件。这些文件的原始版权头与许可声明必须保留；GPL-3.0 与上述协议兼容，组合作品整体按 GPL-3.0 分发。
+
+## 第三方组件
 
 - [AndroidUSBCamera](https://github.com/jiangdongguo/AndroidUSBCamera)（Apache-2.0），本项目的 `libausbc` / `libuvc` / `libuvccommon` 基于其源码并做了本地修复
-- 原生层包含 libuvc、libjpeg-turbo 等第三方代码，版权与许可信息见 `libuvc/src/main/jni` 内各目录
+- 原生层包含 libuvc（BSD-3-Clause）、libjpeg-turbo（IJG / BSD-3-Clause / zlib）、rapidjson（MIT）等第三方代码，版权与许可信息见 `libuvc/src/main/jni` 内各目录
